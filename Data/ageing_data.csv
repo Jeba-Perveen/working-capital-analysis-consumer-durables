@@ -1,0 +1,529 @@
+Company,FY,Type,Category,Age_Bucket,Amount_Cr
+Havells,FY26,Receivable,Undisputed good,Unbilled,7.07
+Havells,FY26,Receivable,Undisputed good,Not due,410.65
+Havells,FY26,Receivable,Undisputed good,Less than 6 months,331.93
+Havells,FY26,Receivable,Undisputed good,6 months-1 year,29.9
+Havells,FY26,Receivable,Undisputed good,1-2 years,19.56
+Havells,FY26,Receivable,Undisputed good,2-3 years,3.64
+Havells,FY26,Receivable,Undisputed good,More than 3 years,22.22
+Havells,FY26,Receivable,Disputed credit impaired,Less than 6 months,0.19
+Havells,FY26,Receivable,Disputed credit impaired,6 months-1 year,1.35
+Havells,FY26,Receivable,Disputed credit impaired,1-2 years,9.2
+Havells,FY26,Receivable,Disputed credit impaired,2-3 years,3.64
+Havells,FY26,Receivable,Disputed credit impaired,More than 3 years,18.48
+Havells,FY25,Receivable,Undisputed good,Unbilled,5.24
+Havells,FY25,Receivable,Undisputed good,Not due,672.26
+Havells,FY25,Receivable,Undisputed good,Less than 6 months,525.56
+Havells,FY25,Receivable,Undisputed good,6 months-1 year,29.77
+Havells,FY25,Receivable,Undisputed good,1-2 years,25.48
+Havells,FY25,Receivable,Undisputed good,2-3 years,20.48
+Havells,FY25,Receivable,Undisputed good,More than 3 years,49.86
+Havells,FY25,Receivable,Disputed credit impaired,Less than 6 months,1.38
+Havells,FY25,Receivable,Disputed credit impaired,6 months-1 year,1.44
+Havells,FY25,Receivable,Disputed credit impaired,1-2 years,5.02
+Havells,FY25,Receivable,Disputed credit impaired,2-3 years,6.28
+Havells,FY25,Receivable,Disputed credit impaired,More than 3 years,22.71
+Havells,FY24,Receivable,Undisputed good,Not due,649.64
+Havells,FY24,Receivable,Undisputed good,Less than 6 months,418.87
+Havells,FY24,Receivable,Undisputed good,6 months-1 year,29.96
+Havells,FY24,Receivable,Undisputed good,1-2 years,45.19
+Havells,FY24,Receivable,Undisputed good,2-3 years,30.06
+Havells,FY24,Receivable,Undisputed good,More than 3 years,50.9
+Havells,FY24,Receivable,Disputed credit impaired,Less than 6 months,2.51
+Havells,FY24,Receivable,Disputed credit impaired,6 months-1 year,1.74
+Havells,FY24,Receivable,Disputed credit impaired,1-2 years,6.33
+Havells,FY24,Receivable,Disputed credit impaired,2-3 years,4.94
+Havells,FY24,Receivable,Disputed credit impaired,More than 3 years,21.6
+Havells,FY23,Receivable,Undisputed good,Not due,269.08
+Havells,FY23,Receivable,Undisputed good,Less than 6 months,601.83
+Havells,FY23,Receivable,Undisputed good,6 months-1 year,69.77
+Havells,FY23,Receivable,Undisputed good,1-2 years,51.13
+Havells,FY23,Receivable,Undisputed good,2-3 years,40.49
+Havells,FY23,Receivable,Undisputed good,More than 3 years,2
+Havells,FY23,Receivable,Disputed credit impaired,Less than 6 months,0.18
+Havells,FY23,Receivable,Disputed credit impaired,6 months-1 year,1.59
+Havells,FY23,Receivable,Disputed credit impaired,1-2 years,5.03
+Havells,FY23,Receivable,Disputed credit impaired,2-3 years,1.53
+Havells,FY23,Receivable,Disputed credit impaired,More than 3 years,20.56
+Havells,FY26,Payable,MSME,Not due,223.24
+Havells,FY26,Payable,Others,Unbilled,239.08
+Havells,FY26,Payable,Others,Not due,2395.75
+Havells,FY26,Payable,Others,Less than 1 year,46.95
+Havells,FY26,Payable,Others,1-2 years,0.95
+Havells,FY26,Payable,Others,2-3 years,0.09
+Havells,FY26,Payable,Others,More than 3 years,0.86
+Havells,FY26,Payable,Disputed Others,2-3 years,0.1
+Havells,FY26,Payable,Disputed Others,More than 3 years,1.38
+Havells,FY25,Payable,MSME,Not due,198.88
+Havells,FY25,Payable,Others,Unbilled,290.23
+Havells,FY25,Payable,Others,Not due,2315.01
+Havells,FY25,Payable,Others,Less than 1 year,237.13
+Havells,FY25,Payable,Others,1-2 years,3.37
+Havells,FY25,Payable,Others,2-3 years,0.01
+Havells,FY25,Payable,Others,More than 3 years,0.86
+Havells,FY25,Payable,Disputed Others,2-3 years,0.1
+Havells,FY25,Payable,Disputed Others,More than 3 years,1.39
+Havells,FY24,Payable,MSME,Not due,195.8
+Havells,FY24,Payable,MSME,Less than 1 year,7.9
+Havells,FY24,Payable,Others,Unbilled,125.09
+Havells,FY24,Payable,Others,Not due,2003.78
+Havells,FY24,Payable,Others,Less than 1 year,349.39
+Havells,FY24,Payable,Others,1-2 years,7.61
+Havells,FY24,Payable,Others,2-3 years,0.84
+Havells,FY24,Payable,Disputed Others,1-2 years,0.1
+Havells,FY24,Payable,Disputed Others,More than 3 years,1.39
+Havells,FY23,Payable,MSME,Not due,150.32
+Havells,FY23,Payable,MSME,Less than 1 year,4.64
+Havells,FY23,Payable,Others,Unbilled,120.11
+Havells,FY23,Payable,Others,Not due,2167.69
+Havells,FY23,Payable,Others,Less than 1 year,188.62
+Havells,FY23,Payable,Others,1-2 years,9.77
+Havells,FY23,Payable,Disputed Others,More than 3 years,1.39
+Voltas,FY26,Receivable,Undisputed good,Not due,1002.36
+Voltas,FY26,Receivable,Undisputed good,Less than 6 months,1567.46
+Voltas,FY26,Receivable,Undisputed good,6 months-1 year,248.85
+Voltas,FY26,Receivable,Undisputed good,1-2 years,208.66
+Voltas,FY26,Receivable,Undisputed good,2-3 years,43.83
+Voltas,FY26,Receivable,Undisputed good,More than 3 years,40.9
+Voltas,FY26,Receivable,Undisputed credit impaired,1-2 years,17.29
+Voltas,FY26,Receivable,Undisputed credit impaired,2-3 years,209.98
+Voltas,FY26,Receivable,Undisputed credit impaired,More than 3 years,544.58
+Voltas,FY26,Receivable,Disputed credit impaired,1-2 years,1.72
+Voltas,FY26,Receivable,Disputed credit impaired,2-3 years,0.93
+Voltas,FY26,Receivable,Disputed credit impaired,More than 3 years,33.17
+Voltas,FY25,Receivable,Undisputed good,Not due,718.9
+Voltas,FY25,Receivable,Undisputed good,Less than 6 months,1330.4
+Voltas,FY25,Receivable,Undisputed good,6 months-1 year,120.14
+Voltas,FY25,Receivable,Undisputed good,1-2 years,86.2
+Voltas,FY25,Receivable,Undisputed good,2-3 years,32.42
+Voltas,FY25,Receivable,Undisputed good,More than 3 years,52.06
+Voltas,FY25,Receivable,Undisputed credit impaired,1-2 years,19.22
+Voltas,FY25,Receivable,Undisputed credit impaired,2-3 years,8.11
+Voltas,FY25,Receivable,Undisputed credit impaired,More than 3 years,151.24
+Voltas,FY25,Receivable,Disputed credit impaired,2-3 years,0.85
+Voltas,FY25,Receivable,Disputed credit impaired,More than 3 years,551.4
+Voltas,FY24,Receivable,Undisputed good,Not due,830.97
+Voltas,FY24,Receivable,Undisputed good,Less than 6 months,1428.34
+Voltas,FY24,Receivable,Undisputed good,6 months-1 year,99.26
+Voltas,FY24,Receivable,Undisputed good,1-2 years,76.87
+Voltas,FY24,Receivable,Undisputed good,2-3 years,81.44
+Voltas,FY24,Receivable,Undisputed good,More than 3 years,5.72
+Voltas,FY24,Receivable,Undisputed significant credit risk,6 months-1 year,4.64
+Voltas,FY24,Receivable,Undisputed significant credit risk,1-2 years,14.06
+Voltas,FY24,Receivable,Undisputed significant credit risk,2-3 years,47.47
+Voltas,FY24,Receivable,Undisputed significant credit risk,More than 3 years,30.1
+Voltas,FY24,Receivable,Undisputed credit impaired,1-2 years,292.44
+Voltas,FY24,Receivable,Undisputed credit impaired,2-3 years,109.24
+Voltas,FY24,Receivable,Undisputed credit impaired,More than 3 years,93.38
+Voltas,FY24,Receivable,Disputed good,More than 3 years,10.16
+Voltas,FY24,Receivable,Disputed credit impaired,1-2 years,0.86
+Voltas,FY24,Receivable,Disputed credit impaired,2-3 years,7.47
+Voltas,FY24,Receivable,Disputed credit impaired,More than 3 years,201.45
+Voltas,FY23,Receivable,Undisputed good,Not due,934.49
+Voltas,FY23,Receivable,Undisputed good,Less than 6 months,717.98
+Voltas,FY23,Receivable,Undisputed good,6 months-1 year,239.9
+Voltas,FY23,Receivable,Undisputed good,1-2 years,160.13
+Voltas,FY23,Receivable,Undisputed good,2-3 years,46.23
+Voltas,FY23,Receivable,Undisputed good,More than 3 years,6.47
+Voltas,FY23,Receivable,Undisputed significant credit risk,6 months-1 year,2.16
+Voltas,FY23,Receivable,Undisputed significant credit risk,1-2 years,91.87
+Voltas,FY23,Receivable,Undisputed significant credit risk,2-3 years,13.12
+Voltas,FY23,Receivable,Undisputed significant credit risk,More than 3 years,33.99
+Voltas,FY23,Receivable,Undisputed credit impaired,1-2 years,66.05
+Voltas,FY23,Receivable,Undisputed credit impaired,2-3 years,130.41
+Voltas,FY23,Receivable,Undisputed credit impaired,More than 3 years,106.11
+Voltas,FY23,Receivable,Disputed good,1-2 years,71.94
+Voltas,FY23,Receivable,Disputed good,2-3 years,0.05
+Voltas,FY23,Receivable,Disputed good,More than 3 years,14.66
+Voltas,FY23,Receivable,Disputed credit impaired,1-2 years,7.42
+Voltas,FY23,Receivable,Disputed credit impaired,2-3 years,6.19
+Voltas,FY23,Receivable,Disputed credit impaired,More than 3 years,104.02
+Voltas,FY26,Payable,MSME,Unbilled,43.55
+Voltas,FY26,Payable,MSME,Not due,202.72
+Voltas,FY26,Payable,MSME,Less than 1 year,391.39
+Voltas,FY26,Payable,MSME,1-2 years,47.82
+Voltas,FY26,Payable,MSME,2-3 years,26.25
+Voltas,FY26,Payable,MSME,More than 3 years,27.31
+Voltas,FY26,Payable,Others,Unbilled,906.34
+Voltas,FY26,Payable,Others,Not due,2219.23
+Voltas,FY26,Payable,Others,Less than 1 year,1089.17
+Voltas,FY26,Payable,Others,1-2 years,65.73
+Voltas,FY26,Payable,Others,2-3 years,48.73
+Voltas,FY26,Payable,Others,More than 3 years,159.42
+Voltas,FY26,Payable,Disputed Others,More than 3 years,0.12
+Voltas,FY25,Payable,MSME,Unbilled,7.35
+Voltas,FY25,Payable,MSME,Not due,148.5
+Voltas,FY25,Payable,MSME,Less than 1 year,212.98
+Voltas,FY25,Payable,MSME,1-2 years,9.44
+Voltas,FY25,Payable,MSME,2-3 years,9.03
+Voltas,FY25,Payable,MSME,More than 3 years,7.77
+Voltas,FY25,Payable,Others,Unbilled,703.39
+Voltas,FY25,Payable,Others,Not due,1352.78
+Voltas,FY25,Payable,Others,Less than 1 year,1168.15
+Voltas,FY25,Payable,Others,1-2 years,62.86
+Voltas,FY25,Payable,Others,2-3 years,53.9
+Voltas,FY25,Payable,Others,More than 3 years,156.07
+Voltas,FY25,Payable,Disputed Others,More than 3 years,0.59
+Voltas,FY24,Payable,MSME,Unbilled,0.64
+Voltas,FY24,Payable,MSME,Not due,88.8
+Voltas,FY24,Payable,MSME,Less than 1 year,141.18
+Voltas,FY24,Payable,MSME,1-2 years,12.68
+Voltas,FY24,Payable,MSME,2-3 years,6.03
+Voltas,FY24,Payable,MSME,More than 3 years,5.83
+Voltas,FY24,Payable,Others,Unbilled,161.9
+Voltas,FY24,Payable,Others,Not due,899.54
+Voltas,FY24,Payable,Others,Less than 1 year,2179.63
+Voltas,FY24,Payable,Others,1-2 years,114.54
+Voltas,FY24,Payable,Others,2-3 years,59.1
+Voltas,FY24,Payable,Others,More than 3 years,184.3
+Voltas,FY24,Payable,Disputed Others,More than 3 years,1.55
+Voltas,FY23,Payable,MSME,Not due,90.47
+Voltas,FY23,Payable,MSME,Less than 1 year,139.45
+Voltas,FY23,Payable,MSME,1-2 years,11.16
+Voltas,FY23,Payable,MSME,2-3 years,3.14
+Voltas,FY23,Payable,MSME,More than 3 years,4.11
+Voltas,FY23,Payable,Others,Unbilled,110.68
+Voltas,FY23,Payable,Others,Not due,1048.74
+Voltas,FY23,Payable,Others,Less than 1 year,1322.23
+Voltas,FY23,Payable,Others,1-2 years,96.68
+Voltas,FY23,Payable,Others,2-3 years,52.31
+Voltas,FY23,Payable,Others,More than 3 years,132.23
+Voltas,FY23,Payable,Disputed Others,More than 3 years,1.43
+Blue Star,FY26,Receivable,Undisputed good,Not due,1019.86
+Blue Star,FY26,Receivable,Undisputed good,Less than 6 months,987.44
+Blue Star,FY26,Receivable,Undisputed good,6 months-1 year,89.82
+Blue Star,FY26,Receivable,Undisputed good,1-2 years,86.32
+Blue Star,FY26,Receivable,Undisputed good,2-3 years,24.96
+Blue Star,FY26,Receivable,Undisputed good,More than 3 years,33.12
+Blue Star,FY26,Receivable,Undisputed credit impaired,Less than 6 months,0.15
+Blue Star,FY26,Receivable,Undisputed credit impaired,6 months-1 year,1.19
+Blue Star,FY26,Receivable,Undisputed credit impaired,1-2 years,8.06
+Blue Star,FY26,Receivable,Undisputed credit impaired,2-3 years,14.43
+Blue Star,FY26,Receivable,Undisputed credit impaired,More than 3 years,32.85
+Blue Star,FY25,Receivable,Undisputed good,Not due,994.62
+Blue Star,FY25,Receivable,Undisputed good,Less than 6 months,836.24
+Blue Star,FY25,Receivable,Undisputed good,6 months-1 year,108.52
+Blue Star,FY25,Receivable,Undisputed good,1-2 years,64.69
+Blue Star,FY25,Receivable,Undisputed good,2-3 years,14.81
+Blue Star,FY25,Receivable,Undisputed good,More than 3 years,14.35
+Blue Star,FY25,Receivable,Undisputed credit impaired,Not due,0.26
+Blue Star,FY25,Receivable,Undisputed credit impaired,Less than 6 months,0.82
+Blue Star,FY25,Receivable,Undisputed credit impaired,6 months-1 year,4.4
+Blue Star,FY25,Receivable,Undisputed credit impaired,1-2 years,16.68
+Blue Star,FY25,Receivable,Undisputed credit impaired,2-3 years,33.38
+Blue Star,FY25,Receivable,Undisputed credit impaired,More than 3 years,40.27
+Blue Star,FY24,Receivable,Undisputed good,Not due,1018.82
+Blue Star,FY24,Receivable,Undisputed good,Less than 6 months,766.34
+Blue Star,FY24,Receivable,Undisputed good,6 months-1 year,123.45
+Blue Star,FY24,Receivable,Undisputed good,1-2 years,79.97
+Blue Star,FY24,Receivable,Undisputed good,2-3 years,17.47
+Blue Star,FY24,Receivable,Undisputed good,More than 3 years,24.83
+Blue Star,FY24,Receivable,Undisputed credit impaired,Less than 6 months,0.36
+Blue Star,FY24,Receivable,Undisputed credit impaired,6 months-1 year,4.6
+Blue Star,FY24,Receivable,Undisputed credit impaired,1-2 years,21.56
+Blue Star,FY24,Receivable,Undisputed credit impaired,2-3 years,24.95
+Blue Star,FY24,Receivable,Undisputed credit impaired,More than 3 years,17.54
+Blue Star,FY23,Receivable,Undisputed good,Not due,651.91
+Blue Star,FY23,Receivable,Undisputed good,Less than 6 months,675.62
+Blue Star,FY23,Receivable,Undisputed good,6 months-1 year,88.87
+Blue Star,FY23,Receivable,Undisputed good,1-2 years,94.92
+Blue Star,FY23,Receivable,Undisputed good,2-3 years,4.34
+Blue Star,FY23,Receivable,Undisputed good,More than 3 years,107.27
+Blue Star,FY23,Receivable,Undisputed credit impaired,Less than 6 months,0.78
+Blue Star,FY23,Receivable,Undisputed credit impaired,6 months-1 year,18.32
+Blue Star,FY23,Receivable,Undisputed credit impaired,1-2 years,3.17
+Blue Star,FY23,Receivable,Undisputed credit impaired,2-3 years,2.74
+Blue Star,FY23,Receivable,Undisputed credit impaired,More than 3 years,25.62
+Blue Star,FY23,Receivable,Disputed good,2-3 years,0.12
+Blue Star,FY23,Receivable,Disputed good,More than 3 years,1.18
+Blue Star,FY23,Receivable,Disputed credit impaired,More than 3 years,1.95
+Blue Star,FY26,Payable,Acceptances,Not due,429.85
+Blue Star,FY26,Payable,MSME,Not due,233.71
+Blue Star,FY26,Payable,MSME,Less than 1 year,38.37
+Blue Star,FY26,Payable,MSME,1-2 years,3.83
+Blue Star,FY26,Payable,MSME,2-3 years,1.16
+Blue Star,FY26,Payable,MSME,More than 3 years,0.89
+Blue Star,FY26,Payable,Others,Not due,1933.86
+Blue Star,FY26,Payable,Others,Less than 1 year,275.78
+Blue Star,FY26,Payable,Others,1-2 years,8.05
+Blue Star,FY26,Payable,Others,2-3 years,6.62
+Blue Star,FY26,Payable,Others,More than 3 years,10.67
+Blue Star,FY26,Payable,Disputed Others,More than 3 years,0.07
+Blue Star,FY25,Payable,Acceptances,Not due,501.27
+Blue Star,FY25,Payable,MSME,Not due,243.26
+Blue Star,FY25,Payable,MSME,Less than 1 year,21.24
+Blue Star,FY25,Payable,MSME,1-2 years,1.78
+Blue Star,FY25,Payable,MSME,2-3 years,0.48
+Blue Star,FY25,Payable,MSME,More than 3 years,1.22
+Blue Star,FY25,Payable,Others,Not due,1999.22
+Blue Star,FY25,Payable,Others,Less than 1 year,627.57
+Blue Star,FY25,Payable,Others,1-2 years,13.25
+Blue Star,FY25,Payable,Others,2-3 years,7.56
+Blue Star,FY25,Payable,Others,More than 3 years,10.35
+Blue Star,FY25,Payable,Disputed Others,2-3 years,0.08
+Blue Star,FY25,Payable,Disputed Others,More than 3 years,0.34
+Blue Star,FY24,Payable,Acceptances,Not due,348.61
+Blue Star,FY24,Payable,MSME,Not due,189.47
+Blue Star,FY24,Payable,MSME,Less than 1 year,36.41
+Blue Star,FY24,Payable,MSME,1-2 years,0.57
+Blue Star,FY24,Payable,MSME,2-3 years,0.78
+Blue Star,FY24,Payable,MSME,More than 3 years,0.66
+Blue Star,FY24,Payable,Others,Not due,1701.36
+Blue Star,FY24,Payable,Others,Less than 1 year,313.99
+Blue Star,FY24,Payable,Others,1-2 years,14.73
+Blue Star,FY24,Payable,Others,2-3 years,3.3
+Blue Star,FY24,Payable,Others,More than 3 years,6.41
+Blue Star,FY24,Payable,Disputed MSME,More than 3 years,0.31
+Blue Star,FY23,Payable,Acceptances,Not due,298.11
+Blue Star,FY23,Payable,MSME,Not due,125.08
+Blue Star,FY23,Payable,MSME,Less than 1 year,35.11
+Blue Star,FY23,Payable,MSME,1-2 years,0.25
+Blue Star,FY23,Payable,MSME,2-3 years,0.03
+Blue Star,FY23,Payable,MSME,More than 3 years,0.06
+Blue Star,FY23,Payable,Others,Not due,1603.98
+Blue Star,FY23,Payable,Others,Less than 1 year,416.17
+Blue Star,FY23,Payable,Others,1-2 years,18.4
+Blue Star,FY23,Payable,Others,2-3 years,5.48
+Blue Star,FY23,Payable,Others,More than 3 years,8.11
+Blue Star,FY23,Payable,Disputed Others,Not due,0.31
+Blue Star,FY23,Payable,Disputed Others,Less than 1 year,0.06
+Blue Star,FY23,Payable,Disputed Others,More than 3 years,0.01
+Crompton,FY26,Receivable,Undisputed good,Not due,744.24
+Crompton,FY26,Receivable,Undisputed good,Less than 6 months,281.93
+Crompton,FY26,Receivable,Undisputed good,6 months-1 year,22.9
+Crompton,FY26,Receivable,Undisputed good,2-3 years,7.16
+Crompton,FY26,Receivable,Undisputed good,More than 3 years,22.17
+Crompton,FY26,Receivable,Undisputed significant credit risk,6 months-1 year,1.62
+Crompton,FY26,Receivable,Undisputed significant credit risk,1-2 years,20.19
+Crompton,FY26,Receivable,Undisputed credit impaired,2-3 years,4.34
+Crompton,FY26,Receivable,Undisputed credit impaired,More than 3 years,12.72
+Crompton,FY26,Receivable,Disputed good,Not due,0.03
+Crompton,FY26,Receivable,Disputed good,Less than 6 months,5.92
+Crompton,FY26,Receivable,Disputed good,6 months-1 year,9.43
+Crompton,FY26,Receivable,Disputed significant credit risk,1-2 years,9.56
+Crompton,FY26,Receivable,Disputed credit impaired,2-3 years,5.82
+Crompton,FY26,Receivable,Disputed credit impaired,More than 3 years,2.95
+Crompton,FY25,Receivable,Undisputed good,Not due,507.48
+Crompton,FY25,Receivable,Undisputed good,Less than 6 months,136.76
+Crompton,FY25,Receivable,Undisputed good,6 months-1 year,22.45
+Crompton,FY25,Receivable,Undisputed good,1-2 years,9.29
+Crompton,FY25,Receivable,Undisputed good,2-3 years,10.61
+Crompton,FY25,Receivable,Undisputed good,More than 3 years,10.43
+Crompton,FY25,Receivable,Undisputed significant credit risk,6 months-1 year,1.81
+Crompton,FY25,Receivable,Undisputed significant credit risk,1-2 years,31.29
+Crompton,FY25,Receivable,Undisputed credit impaired,Less than 6 months,0.49
+Crompton,FY25,Receivable,Undisputed credit impaired,6 months-1 year,0.48
+Crompton,FY25,Receivable,Undisputed credit impaired,1-2 years,1.21
+Crompton,FY25,Receivable,Undisputed credit impaired,2-3 years,2.07
+Crompton,FY25,Receivable,Undisputed credit impaired,More than 3 years,17.33
+Crompton,FY25,Receivable,Disputed good,Less than 6 months,1.1
+Crompton,FY25,Receivable,Disputed good,6 months-1 year,2.57
+Crompton,FY25,Receivable,Disputed significant credit risk,1-2 years,20.77
+Crompton,FY25,Receivable,Disputed credit impaired,2-3 years,3.87
+Crompton,FY25,Receivable,Disputed credit impaired,More than 3 years,0.89
+Crompton,FY24,Receivable,Undisputed good,Not due,453.38
+Crompton,FY24,Receivable,Undisputed good,Less than 6 months,185.2
+Crompton,FY24,Receivable,Undisputed good,6 months-1 year,53.72
+Crompton,FY24,Receivable,Undisputed good,1-2 years,2.93
+Crompton,FY24,Receivable,Undisputed significant credit risk,1-2 years,41.08
+Crompton,FY24,Receivable,Undisputed significant credit risk,2-3 years,0.09
+Crompton,FY24,Receivable,Undisputed credit impaired,Less than 6 months,0.1
+Crompton,FY24,Receivable,Undisputed credit impaired,2-3 years,30.2
+Crompton,FY24,Receivable,Undisputed credit impaired,More than 3 years,20.83
+Crompton,FY24,Receivable,Disputed good,Not due,0.45
+Crompton,FY24,Receivable,Disputed good,Less than 6 months,0.26
+Crompton,FY24,Receivable,Disputed good,6 months-1 year,0.3
+Crompton,FY24,Receivable,Disputed significant credit risk,1-2 years,1.23
+Crompton,FY24,Receivable,Disputed significant credit risk,2-3 years,0.01
+Crompton,FY24,Receivable,Disputed credit impaired,2-3 years,1.79
+Crompton,FY24,Receivable,Disputed credit impaired,More than 3 years,10.74
+Crompton,FY23,Receivable,Undisputed good,Not due,517.35
+Crompton,FY23,Receivable,Undisputed good,Less than 6 months,118.57
+Crompton,FY23,Receivable,Undisputed good,6 months-1 year,30.12
+Crompton,FY23,Receivable,Undisputed good,1-2 years,4.13
+Crompton,FY23,Receivable,Undisputed significant credit risk,1-2 years,33.39
+Crompton,FY23,Receivable,Undisputed significant credit risk,2-3 years,0.49
+Crompton,FY23,Receivable,Undisputed credit impaired,2-3 years,18.89
+Crompton,FY23,Receivable,Undisputed credit impaired,More than 3 years,8.09
+Crompton,FY23,Receivable,Disputed good,Not due,0.02
+Crompton,FY23,Receivable,Disputed good,Less than 6 months,0.3
+Crompton,FY23,Receivable,Disputed good,6 months-1 year,0.01
+Crompton,FY23,Receivable,Disputed good,1-2 years,0.13
+Crompton,FY23,Receivable,Disputed significant credit risk,1-2 years,0.7
+Crompton,FY23,Receivable,Disputed significant credit risk,2-3 years,4.11
+Crompton,FY23,Receivable,Disputed credit impaired,2-3 years,0.13
+Crompton,FY23,Receivable,Disputed credit impaired,More than 3 years,6.02
+Crompton,FY26,Payable,MSME,Not due,284.11
+Crompton,FY26,Payable,MSME,Less than 1 year,127.22
+Crompton,FY26,Payable,Others,Unbilled,348.02
+Crompton,FY26,Payable,Others,Not due,718.3
+Crompton,FY26,Payable,Others,Less than 1 year,367.52
+Crompton,FY26,Payable,Others,1-2 years,16.74
+Crompton,FY26,Payable,Others,2-3 years,1.53
+Crompton,FY26,Payable,Others,More than 3 years,6.84
+Crompton,FY25,Payable,MSME,Not due,203.83
+Crompton,FY25,Payable,MSME,Less than 1 year,54.04
+Crompton,FY25,Payable,Others,Unbilled,258.56
+Crompton,FY25,Payable,Others,Not due,477.82
+Crompton,FY25,Payable,Others,Less than 1 year,370.33
+Crompton,FY25,Payable,Others,1-2 years,13.52
+Crompton,FY25,Payable,Others,2-3 years,8.59
+Crompton,FY25,Payable,Others,More than 3 years,24.98
+Crompton,FY24,Payable,MSME,Not due,210.93
+Crompton,FY24,Payable,MSME,Less than 1 year,50.64
+Crompton,FY24,Payable,Others,Not due,671.69
+Crompton,FY24,Payable,Others,Less than 1 year,317.73
+Crompton,FY24,Payable,Others,1-2 years,59.53
+Crompton,FY24,Payable,Others,2-3 years,6.04
+Crompton,FY24,Payable,Others,More than 3 years,11.93
+Crompton,FY23,Payable,MSME,Not due,195.15
+Crompton,FY23,Payable,MSME,Less than 1 year,50.03
+Crompton,FY23,Payable,Others,Not due,615
+Crompton,FY23,Payable,Others,Less than 1 year,159.25
+Crompton,FY23,Payable,Others,1-2 years,10.53
+Crompton,FY23,Payable,Others,2-3 years,5.08
+Crompton,FY23,Payable,Others,More than 3 years,13.53
+V-Guard,FY26,Receivable,Undisputed good,Not due,406.14
+V-Guard,FY26,Receivable,Undisputed good,Less than 6 months,126.09
+V-Guard,FY26,Receivable,Undisputed good,6 months-1 year,4.22
+V-Guard,FY26,Receivable,Undisputed good,1-2 years,2.79
+V-Guard,FY26,Receivable,Undisputed good,2-3 years,1.32
+V-Guard,FY26,Receivable,Undisputed good,More than 3 years,1.79
+V-Guard,FY26,Receivable,Disputed good,1-2 years,1.42
+V-Guard,FY26,Receivable,Disputed good,2-3 years,1.19
+V-Guard,FY26,Receivable,Disputed good,More than 3 years,21.3
+V-Guard,FY25,Receivable,Undisputed good,Not due,422.77
+V-Guard,FY25,Receivable,Undisputed good,Less than 6 months,118.38
+V-Guard,FY25,Receivable,Undisputed good,6 months-1 year,4.91
+V-Guard,FY25,Receivable,Undisputed good,1-2 years,3.12
+V-Guard,FY25,Receivable,Undisputed good,2-3 years,1.07
+V-Guard,FY25,Receivable,Undisputed good,More than 3 years,1.15
+V-Guard,FY25,Receivable,Disputed good,1-2 years,0.6
+V-Guard,FY25,Receivable,Disputed good,2-3 years,3.77
+V-Guard,FY25,Receivable,Disputed good,More than 3 years,18.47
+V-Guard,FY24,Receivable,Undisputed good,Not due,468.17
+V-Guard,FY24,Receivable,Undisputed good,Less than 6 months,122.35
+V-Guard,FY24,Receivable,Undisputed good,6 months-1 year,6.37
+V-Guard,FY24,Receivable,Undisputed good,1-2 years,2.7
+V-Guard,FY24,Receivable,Undisputed good,2-3 years,0.55
+V-Guard,FY24,Receivable,Undisputed good,More than 3 years,1.52
+V-Guard,FY24,Receivable,Disputed good,1-2 years,3.92
+V-Guard,FY24,Receivable,Disputed good,2-3 years,0.55
+V-Guard,FY24,Receivable,Disputed good,More than 3 years,20.59
+V-Guard,FY23,Receivable,Undisputed good,Not due,455.05
+V-Guard,FY23,Receivable,Undisputed good,Less than 6 months,97.12
+V-Guard,FY23,Receivable,Undisputed good,6 months-1 year,3.43
+V-Guard,FY23,Receivable,Undisputed good,1-2 years,1.86
+V-Guard,FY23,Receivable,Undisputed good,2-3 years,0.45
+V-Guard,FY23,Receivable,Undisputed good,More than 3 years,1.6
+V-Guard,FY23,Receivable,Disputed good,1-2 years,0.64
+V-Guard,FY23,Receivable,Disputed good,2-3 years,3.6
+V-Guard,FY23,Receivable,Disputed good,More than 3 years,18.63
+V-Guard,FY26,Payable,MSME,Not due,75.54
+V-Guard,FY26,Payable,MSME,Less than 1 year,0.2
+V-Guard,FY26,Payable,MSME,1-2 years,0.03
+V-Guard,FY26,Payable,MSME,More than 3 years,0.01
+V-Guard,FY26,Payable,Others,Not due,603.91
+V-Guard,FY26,Payable,Others,Less than 1 year,54.58
+V-Guard,FY26,Payable,Others,1-2 years,0.64
+V-Guard,FY26,Payable,Others,2-3 years,1.16
+V-Guard,FY26,Payable,Others,More than 3 years,2.4
+V-Guard,FY25,Payable,MSME,Not due,55.08
+V-Guard,FY25,Payable,MSME,Less than 1 year,1.68
+V-Guard,FY25,Payable,MSME,2-3 years,0.01
+V-Guard,FY25,Payable,Others,Not due,526.29
+V-Guard,FY25,Payable,Others,Less than 1 year,66.78
+V-Guard,FY25,Payable,Others,1-2 years,2.21
+V-Guard,FY25,Payable,Others,2-3 years,1.93
+V-Guard,FY25,Payable,Others,More than 3 years,2.97
+V-Guard,FY24,Payable,MSME,Not due,62.01
+V-Guard,FY24,Payable,MSME,Less than 1 year,25.82
+V-Guard,FY24,Payable,Others,Not due,335.07
+V-Guard,FY24,Payable,Others,Less than 1 year,107.37
+V-Guard,FY24,Payable,Others,1-2 years,6.8
+V-Guard,FY24,Payable,Others,2-3 years,4.57
+V-Guard,FY24,Payable,Others,More than 3 years,8.38
+V-Guard,FY23,Payable,MSME,Not due,63.75
+V-Guard,FY23,Payable,MSME,Less than 1 year,0.32
+V-Guard,FY23,Payable,Others,Not due,320.25
+V-Guard,FY23,Payable,Others,Less than 1 year,90.21
+V-Guard,FY23,Payable,Others,1-2 years,5.38
+V-Guard,FY23,Payable,Others,2-3 years,3.11
+V-Guard,FY23,Payable,Others,More than 3 years,5.32
+Symphony,FY26,Receivable,Undisputed good,Not due,104.22
+Symphony,FY26,Receivable,Undisputed good,Less than 6 months,45.17
+Symphony,FY26,Receivable,Undisputed good,6 months-1 year,1.11
+Symphony,FY26,Receivable,Undisputed good,1-2 years,0.82
+Symphony,FY26,Receivable,Undisputed good,2-3 years,0.16
+Symphony,FY26,Receivable,Undisputed good,More than 3 years,0.01
+Symphony,FY26,Receivable,Undisputed credit impaired,Less than 6 months,0.01
+Symphony,FY26,Receivable,Undisputed credit impaired,1-2 years,0.32
+Symphony,FY26,Receivable,Undisputed credit impaired,2-3 years,1.18
+Symphony,FY26,Receivable,Undisputed credit impaired,More than 3 years,1.26
+Symphony,FY25,Receivable,Undisputed good,Not due,125.34
+Symphony,FY25,Receivable,Undisputed good,Less than 6 months,12.08
+Symphony,FY25,Receivable,Undisputed good,6 months-1 year,2.58
+Symphony,FY25,Receivable,Undisputed good,1-2 years,1.17
+Symphony,FY25,Receivable,Undisputed good,2-3 years,0.2
+Symphony,FY25,Receivable,Undisputed good,More than 3 years,0.03
+Symphony,FY25,Receivable,Undisputed credit impaired,2-3 years,0.44
+Symphony,FY25,Receivable,Undisputed credit impaired,More than 3 years,1.06
+Symphony,FY25,Receivable,Disputed credit impaired,6 months-1 year,0.01
+Symphony,FY25,Receivable,Disputed credit impaired,1-2 years,0.26
+Symphony,FY25,Receivable,Disputed credit impaired,2-3 years,0.09
+Symphony,FY25,Receivable,Disputed credit impaired,More than 3 years,0.24
+Symphony,FY24,Receivable,Undisputed good,Not due,124.07
+Symphony,FY24,Receivable,Undisputed good,Less than 6 months,41.46
+Symphony,FY24,Receivable,Undisputed good,6 months-1 year,1.99
+Symphony,FY24,Receivable,Undisputed good,1-2 years,0.87
+Symphony,FY24,Receivable,Undisputed good,2-3 years,0.74
+Symphony,FY24,Receivable,Undisputed credit impaired,1-2 years,0.45
+Symphony,FY24,Receivable,Undisputed credit impaired,2-3 years,0.63
+Symphony,FY24,Receivable,Disputed credit impaired,2-3 years,0.03
+Symphony,FY23,Receivable,Undisputed good,Not due,104.84
+Symphony,FY23,Receivable,Undisputed good,Less than 6 months,4.73
+Symphony,FY23,Receivable,Undisputed good,6 months-1 year,2.99
+Symphony,FY23,Receivable,Undisputed good,1-2 years,0.46
+Symphony,FY23,Receivable,Undisputed good,2-3 years,11.4
+Symphony,FY23,Receivable,Undisputed good,More than 3 years,2.7
+Symphony,FY23,Receivable,Undisputed credit impaired,6 months-1 year,0.46
+Symphony,FY23,Receivable,Undisputed credit impaired,1-2 years,0.57
+Symphony,FY23,Receivable,Disputed credit impaired,1-2 years,0.04
+Symphony,FY23,Receivable,Disputed credit impaired,2-3 years,0.01
+Symphony,FY26,Payable,MSME,Unbilled,0.8
+Symphony,FY26,Payable,MSME,Not due,3.77
+Symphony,FY26,Payable,MSME,Less than 1 year,1.54
+Symphony,FY26,Payable,Others,Unbilled,63.49
+Symphony,FY26,Payable,Others,Not due,32.86
+Symphony,FY26,Payable,Others,Less than 1 year,25.5
+Symphony,FY26,Payable,Others,1-2 years,0.6
+Symphony,FY26,Payable,Others,2-3 years,0.09
+Symphony,FY26,Payable,Others,More than 3 years,0.21
+Symphony,FY25,Payable,MSME,Unbilled,0.66
+Symphony,FY25,Payable,MSME,Not due,0.7
+Symphony,FY25,Payable,MSME,Less than 1 year,0.46
+Symphony,FY25,Payable,Others,Unbilled,93.91
+Symphony,FY25,Payable,Others,Not due,65.58
+Symphony,FY25,Payable,Others,Less than 1 year,17.5
+Symphony,FY25,Payable,Others,1-2 years,0.08
+Symphony,FY25,Payable,Others,2-3 years,0.13
+Symphony,FY25,Payable,Others,More than 3 years,0.07
+Symphony,FY24,Payable,MSME,Unbilled,0.51
+Symphony,FY24,Payable,MSME,Not due,6.66
+Symphony,FY24,Payable,MSME,Less than 1 year,0.38
+Symphony,FY24,Payable,Others,Unbilled,76.92
+Symphony,FY24,Payable,Others,Not due,37.54
+Symphony,FY24,Payable,Others,Less than 1 year,26.51
+Symphony,FY24,Payable,Others,1-2 years,0.22
+Symphony,FY24,Payable,Others,2-3 years,0.07
+Symphony,FY24,Payable,Others,More than 3 years,0.05
+Symphony,FY23,Payable,MSME,Unbilled,0.39
+Symphony,FY23,Payable,MSME,Not due,3.48
+Symphony,FY23,Payable,MSME,Less than 1 year,0.26
+Symphony,FY23,Payable,MSME,1-2 years,0.02
+Symphony,FY23,Payable,Others,Unbilled,65.22
+Symphony,FY23,Payable,Others,Not due,49.9
+Symphony,FY23,Payable,Others,Less than 1 year,43.65
+Symphony,FY23,Payable,Others,1-2 years,1.19
+Symphony,FY23,Payable,Others,2-3 years,0.08
+Symphony,FY23,Payable,Others,More than 3 years,1.34
