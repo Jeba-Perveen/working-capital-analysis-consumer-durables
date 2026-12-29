@@ -3,6 +3,22 @@
 ## Business Problem
 A company can report profit and still have its cash stuck with customers or in inventory. This project finds where cash is blocked and which companies show the most working capital risk.
 
+## Project Structure
+```
+working-capital-analysis/
+├── data/
+│   ├── financial_data.csv
+│   └── ageing_data.csv
+├── sql/
+│   └── working_capital_analysis.sql
+├── dashboard/
+│   ├── working_capital_analysis.pbix
+│   ├── 1_overview.png
+│   ├── 2_cash_receivables.png
+│   └── 3_risk_suppliers.png
+└── README.md
+```
+
 ## Data
 - **Companies:** Havells, Voltas, Blue Star, Crompton, V-Guard, Symphony
 - **Source:** Consolidated annual reports (₹ crore)
