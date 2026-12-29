@@ -6,12 +6,12 @@ A company can report profit and still have its cash stuck with customers or in i
 ## Project Structure
 ```
 working-capital-analysis/
-├── data/
+├── Data/
 │   ├── financial_data.csv
 │   └── ageing_data.csv
-├── sql/
+├── SQL/
 │   └── working_capital_analysis.sql
-├── dashboard/
+├── Dashboard/
 │   ├── working_capital_analysis.pbix
 │   ├── 1_overview.png
 │   ├── 2_cash_receivables.png
