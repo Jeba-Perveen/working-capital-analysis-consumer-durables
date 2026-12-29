@@ -57,9 +57,9 @@ working-capital-analysis/
 
 
 ## Dashboard
-![Overview](dashboard/1_overview.png)
-![Cash and Receivables](dashboard/2_cash_receivables.png)
-![Risk and Suppliers](dashboard/3_risk_suppliers.png)
+![Overview](Dashboard/1_overview.png)
+![Cash and Receivables](Dashboard/2_cash_receivables.png)
+![Risk and Suppliers](Dashboard/3_risk_suppliers.png)
 
 ## Author
 ### Jeba Perveen
